@@ -1,0 +1,114 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "5.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.Account": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    },
+    "Volo.Abp.BlobStoring.Database": {
+      "version": "10.7.0",
+      "isInstalled": true,
+      "creationTime": "12/21/2026 09:05:37 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "ABPCourse.Demo1.Application": {
+      "path": "src/ABPCourse.Demo1.Application/ABPCourse.Demo1.Application.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.Application.Tests": {
+      "path": "test/ABPCourse.Demo1.Application.Tests/ABPCourse.Demo1.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "ABPCourse.Demo1.Domain.Shared": {
+      "path": "src/ABPCourse.Demo1.Domain.Shared/ABPCourse.Demo1.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.Application.Contracts": {
+      "path": "src/ABPCourse.Demo1.Application.Contracts/ABPCourse.Demo1.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.HttpApi": {
+      "path": "src/ABPCourse.Demo1.HttpApi/ABPCourse.Demo1.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.HttpApi.Client": {
+      "path": "src/ABPCourse.Demo1.HttpApi.Client/ABPCourse.Demo1.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.EntityFrameworkCore.Tests": {
+      "path": "test/ABPCourse.Demo1.EntityFrameworkCore.Tests/ABPCourse.Demo1.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "ABPCourse.Demo1.EntityFrameworkCore": {
+      "path": "src/ABPCourse.Demo1.EntityFrameworkCore/ABPCourse.Demo1.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.TestBase": {
+      "path": "test/ABPCourse.Demo1.TestBase/ABPCourse.Demo1.TestBase.abppkg",
+      "folder": "test"
+    },
+    "ABPCourse.Demo1.Domain.Tests": {
+      "path": "test/ABPCourse.Demo1.Domain.Tests/ABPCourse.Demo1.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "ABPCourse.Demo1.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/ABPCourse.Demo1.HttpApi.Client.ConsoleTestApp/ABPCourse.Demo1.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "ABPCourse.Demo1.DbMigrator": {
+      "path": "src/ABPCourse.Demo1.DbMigrator/ABPCourse.Demo1.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.HttpApi.Host": {
+      "path": "src/ABPCourse.Demo1.HttpApi.Host/ABPCourse.Demo1.HttpApi.Host.abppkg",
+      "folder": "src"
+    },
+    "ABPCourse.Demo1.Domain": {
+      "path": "src/ABPCourse.Demo1.Domain/ABPCourse.Demo1.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

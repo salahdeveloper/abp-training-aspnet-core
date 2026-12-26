@@ -1,0 +1,23 @@
+<Solution>
+    <Configurations>
+        <Platform Name="Any CPU" />
+    </Configurations>
+    <Folder Name="/src/">
+        <Project Path="src/ABPCourse.Demo1.Domain/ABPCourse.Demo1.Domain.csproj" />
+        <Project Path="src/ABPCourse.Demo1.Application/ABPCourse.Demo1.Application.csproj" />
+        <Project Path="src/ABPCourse.Demo1.EntityFrameworkCore/ABPCourse.Demo1.EntityFrameworkCore.csproj" />
+        <Project Path="src/ABPCourse.Demo1.Domain.Shared/ABPCourse.Demo1.Domain.Shared.csproj" />
+        <Project Path="src/ABPCourse.Demo1.Application.Contracts/ABPCourse.Demo1.Application.Contracts.csproj" />
+        <Project Path="src/ABPCourse.Demo1.HttpApi/ABPCourse.Demo1.HttpApi.csproj" />
+        <Project Path="src/ABPCourse.Demo1.HttpApi.Client/ABPCourse.Demo1.HttpApi.Client.csproj" />
+        <Project Path="src/ABPCourse.Demo1.HttpApi.Host/ABPCourse.Demo1.HttpApi.Host.csproj" />
+        <Project Path="src/ABPCourse.Demo1.DbMigrator/ABPCourse.Demo1.DbMigrator.csproj" />
+    </Folder>
+    <Folder Name="/test/">
+        <Project Path="test/ABPCourse.Demo1.Application.Tests/ABPCourse.Demo1.Application.Tests.csproj" />
+        <Project Path="test/ABPCourse.Demo1.EntityFrameworkCore.Tests/ABPCourse.Demo1.EntityFrameworkCore.Tests.csproj" />
+        <Project Path="test/ABPCourse.Demo1.TestBase/ABPCourse.Demo1.TestBase.csproj" />
+        <Project Path="test/ABPCourse.Demo1.Domain.Tests/ABPCourse.Demo1.Domain.Tests.csproj" />
+        <Project Path="test/ABPCourse.Demo1.HttpApi.Client.ConsoleTestApp/ABPCourse.Demo1.HttpApi.Client.ConsoleTestApp.csproj" />
+    </Folder>
+</Solution>
