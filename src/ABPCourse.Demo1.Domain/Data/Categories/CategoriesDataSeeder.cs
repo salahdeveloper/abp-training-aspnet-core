@@ -44,7 +44,7 @@ namespace ABPCourse.Demo1.Data.Categories
                              descriptionEn: "All Plastic")
             };
 
-                this.categoriesRepository.InsertManyAsync(categories);
+                await categoriesRepository.InsertManyAsync(categories);
             }
         }
     }
