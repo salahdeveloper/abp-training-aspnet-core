@@ -1,4 +1,6 @@
 ﻿using ABPCourse.Demo1.Bases;
+using ABPCourse.Demo1.Permissions;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -6,6 +8,7 @@ using System.Linq;
 using System.Linq.Dynamic.Core;
 using System.Threading.Tasks;
 using Volo.Abp.Application.Dtos;
+using Volo.Abp.Authorization;
 using Volo.Abp.Domain.Repositories;
 using Volo.Abp.ObjectMapping;
 
@@ -26,6 +29,7 @@ namespace ABPCourse.Demo1.Products
         #endregion
 
         #region IProductAppService
+        [Authorize(Demo1Permissions.CreateEditProductPermission)]
         public async Task<ProductDto> CreateProductAsync(CreateUpdateProductDto input)
         {
             // Validation
@@ -45,6 +49,7 @@ namespace ABPCourse.Demo1.Products
             return ObjectMapper.Map<Product, ProductDto>(product);
         }
 
+        [Authorize(Demo1Permissions.DeleteProductPermission)]
         public async Task<bool> DeleteProductAsync(int id)
         {
             var existingProduct = await productRepository.GetAsync(id);
@@ -55,6 +60,7 @@ namespace ABPCourse.Demo1.Products
             return true;
         }
 
+        [Authorize(Demo1Permissions.ListProductPermission)]
         public async Task<PagedResultDto<ProductDto>> GetListAsync(GetProductListDto input)
         {
             if(input.Sorting.IsNullOrWhiteSpace())
@@ -69,6 +75,9 @@ namespace ABPCourse.Demo1.Products
                                     .WhereIf(!input.Filter.IsNullOrWhiteSpace(),
                                         product => product.NameAr.Contains(input.Filter) ||
                                                     product.NameEn.Contains(input.Filter))
+                                    .WhereIf(input.CategoryId.HasValue,
+                                        product => product.CategoryId == input.CategoryId
+                                    )
                                     .Skip(input.SkipCount)
                                     .Take(input.MaxResultCount)
                                     .OrderBy(input.Sorting)
@@ -86,8 +95,16 @@ namespace ABPCourse.Demo1.Products
                         
         }
 
+        [Authorize(Demo1Permissions.GetProductPermission)]
         public async Task<ProductDto> GetProductAsync(int id)
         {
+
+            var result = await AuthorizationService.AuthorizeAsync(Demo1Permissions.CreateEditProductPermission);
+            if(result.Succeeded == false)
+            {
+                throw new AbpAuthorizationException("You don't have permission for this action");
+            }
+
             var product = await productRepository
                 .WithDetailsAsync(product => product.Category)
                 .Result
